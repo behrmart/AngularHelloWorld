@@ -5,3 +5,10 @@
   Bienvenido a tu primer componente de Angular 😏{{ title }}!
 </p>
 
+<input
+  type="text"
+  placeholder="Escribe tu nombre"
+  [value]="nombre"
+  (input)="nombre = (event.target as HTMLInputElement).value"
+/>
+<button (click)="nombre = 'Bernardo'">Resetear</button>
